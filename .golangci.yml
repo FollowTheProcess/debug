@@ -20,6 +20,7 @@ linters:
     - decorder  # Don't care about this
     - err113  # Not everything needs this
     - exhaustruct  # This is just a bad idea
+    - exhaustruct_v5  # Still a bad idea
     - forbidigo  # Nothing to forbid
     - funlen  # Bad metric for complexity
     - goconst  # Got significantly more annoying recently
@@ -71,7 +72,7 @@ linters:
 
     exhaustive:
       check:
-        - map
+        - mapliteral
         - switch
       default-signifies-exhaustive: true
 
